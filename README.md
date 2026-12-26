@@ -1,5 +1,7 @@
 # POP de Elite
 
+POP de Elite turns a conversation with a hospital team into draft procedures, checklists and consent form templates for review.
+
 > **Drafting aid. Not validated for clinical use.**
 > POP de Elite drafts institutional quality documents — standard operating
 > procedures, policies, protocols, checklists, consent form templates and others —
@@ -13,14 +15,7 @@
   <img src="img/welcome.png" alt="The POP de Elite welcome screen: three steps, the document types in two groups, and example requests" width="100%">
 </p>
 
-Part of the **[Radioterapia.AI](https://radioterapia.ai)** **web** ecosystem.
-It runs inside the Expert area of radioterapia.ai, in the main panel beside the
-site's navigation sidebar.
-
-The ecosystem is kept in three deliberately separate layers: **mobile**, the tablet
-apps used at the treatment machine; **local**, the tools that run on a Windows
-workstation; and **web**, the AI-first agents and the hub — this one. They share a
-name and a clinical posture, not a codebase.
+Teams can open POP de Elite in the Expert area of [radioterapia.ai](https://radioterapia.ai). The app creates a Word document and, for some document types, an Excel workbook, a PowerPoint presentation or both.
 
 ---
 
